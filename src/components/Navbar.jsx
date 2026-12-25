@@ -24,7 +24,7 @@ export const Navbar = ({ menuOpen, setMenuOpen }) => {
           <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-cyan-300/30 bg-cyan-300/10 font-mono text-sm font-bold text-cyan-200 transition group-hover:border-cyan-200/70 group-hover:bg-cyan-200/15">AS</span>
           <span className="leading-tight">
             <span className="block text-sm font-semibold tracking-wide text-white">Aloknath Sah</span>
-            <span className="mt-1 block text-[10px] uppercase tracking-[0.22em] text-slate-500">Frontend engineering</span>
+            <span className="mt-1 block text-[10px] uppercase tracking-[0.22em] text-slate-500">Full-stack engineering</span>
           </span>
         </a>
 

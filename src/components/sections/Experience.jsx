@@ -4,32 +4,31 @@ const roles = [
   {
     company: 'Affine',
     location: 'Bangalore, India',
-    role: 'Senior Software Engineer',
+    role: 'Senior Software Engineer (Full-Stack)',
     dates: 'Jul 2025 — Present',
     current: true,
-    summary: 'Frontend architecture, product delivery and performance engineering for complex web applications.',
+    summary: 'Led product development across React/TypeScript interfaces, Python backend pipelines, and Azure infrastructure.',
     wins: [
-      'Built a GenAI-powered React application for Intertek, reducing report preparation from approximately 2 days to around 15 minutes.',
-      'Owned frontend architecture, component design, API integration and production delivery; mentored 2 developers.',
-      'Optimized a report-rendering experience spanning 100+ pages using virtualization and rendering improvements to help prevent browser freezes.',
-      'Added IndexedDB-based client caching to reduce redundant requests and improve responsiveness for frequently accessed data.',
+      'Architected Azure Service Bus workers and Web PubSub progress tracking to run long-running report jobs asynchronously without blocking requests.',
+      'Engineered dual sync/async Redis caching with targeted invalidation alongside Cosmos DB persistence, Blob storage, and Key Vault secret loading.',
+      'Built multi-format DOCX/XLSX export, verdict-resolution, and ingestion/validation pipelines—pairing selective LLM workflows with deterministic checks to cut prep from ~2 days to ~15 minutes.',
+      'Owned API routing, JWT auth, OpenAPI contract governance, mentorship for 2 engineers, and a virtualized 100+ page React workspace with IndexedDB caching.',
     ],
-    stack: ['React', 'TypeScript', 'IndexedDB', 'Performance', 'GenAI'],
+    stack: ['Python', 'FastAPI', 'React', 'TypeScript', 'Redis', 'Azure Service Bus', 'Cosmos DB'],
   },
   {
     company: 'Sparkviz Technologies',
     location: 'Bangalore, India',
-    role: 'Frontend Developer',
+    role: 'Senior Software Engineer (Full-Stack — React / FastAPI)',
     dates: 'Jun 2023 — Jul 2025',
-    summary: 'Built healthcare analytics, persistent multi-step assessments, and independently deployable micro-frontend experiences.',
+    summary: 'Owned end-to-end delivery of a multi-step clinical assessment and risk analytics platform across FastAPI APIs and micro-frontends.',
     wins: [
-      'Built a clinical assessment and risk analytics platform with dynamic questionnaires and interactive clinician dashboards.',
-      'Used IndexedDB to persist deep form state so users could resume long assessments at their exact drop-off point after refresh.',
-      'Improved page-load time by 30% through bundle optimization, lazy loading and rendering improvements.',
-      'Owned a fleet onboarding and freight-booking micro frontend using Webpack Module Federation; virtualized 2,000+ fleet records.',
-      'Applied WCAG AA practices, semantic form progress, keyboard access and accessible modal focus behavior.',
+      'Designed micro-frontend boundaries with Webpack Module Federation and a TypeScript monorepo using shared design-system packages and versioned contracts.',
+      'Engineered persistent form hydration with IndexedDB and normalized state so clinicians can resume deep assessments across reloads.',
+      'Built FastAPI endpoints with Pydantic v2 validation, dependency-injected RBAC, idempotent autosave, and optimistic concurrency checks.',
+      'Reduced page load times by 30% via code splitting and render tuning while enforcing WCAG AA accessibility, focus traps, and LLD patterns.',
     ],
-    stack: ['React', 'TypeScript', 'Module Federation', 'IndexedDB', 'WCAG AA'],
+    stack: ['React', 'TypeScript', 'FastAPI', 'Module Federation', 'IndexedDB', 'WCAG AA'],
   },
   {
     company: 'AJIO · Reliance Retail',
@@ -57,7 +56,7 @@ export const Experience = () => (
             <h2 className="section-title">Work shaped by <span className="text-gradient">impact.</span></h2>
           </div>
           <p className="max-w-md text-sm leading-7 text-slate-400 sm:text-base">
-            I care about more than shipping UI: I look for the rendering bottleneck, simplify the architecture, and make the experience work better for people.
+            I care about more than shipping UI: I align API contracts, caching, queue resilience, and rendering speed so products hold up in production.
           </p>
         </div>
       </RevealOnScroll>

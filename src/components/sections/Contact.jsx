@@ -42,7 +42,7 @@ export const Contact = () => {
               <p className="section-kicker">Get in touch</p>
               <h2 className="section-title">Let's build something <span className="text-gradient">meaningful.</span></h2>
             </div>
-            <p className="max-w-md text-sm leading-7 text-slate-400 sm:text-base">For frontend architecture, performance engineering, product UI, or just a thoughtful conversation—feel free to reach out.</p>
+            <p className="max-w-md text-sm leading-7 text-slate-400 sm:text-base">For full-stack architecture, React/FastAPI products, performance engineering, or a thoughtful conversation—feel free to reach out.</p>
           </div>
         </RevealOnScroll>
 
@@ -60,7 +60,7 @@ export const Contact = () => {
               <a href="https://github.com/Aloknath-sah" target="_blank" rel="noreferrer" className="mt-3 flex items-center justify-between rounded-xl border border-white/[0.08] bg-white/[0.025] p-4 transition hover:border-cyan-200/30 hover:bg-white/[0.045]">
                 <span><span className="block text-xs text-slate-500">Code & experiments</span><span className="mt-1 block text-sm font-medium text-white">GitHub</span></span><span aria-hidden="true" className="text-cyan-200">↗</span>
               </a>
-              <p className="mt-7 font-mono text-[10px] uppercase tracking-[0.18em] text-slate-600">Bengaluru, India · Frontend engineering</p>
+              <p className="mt-7 font-mono text-[10px] uppercase tracking-[0.18em] text-slate-600">Bengaluru, India · Full-stack engineering</p>
             </div>
           </RevealOnScroll>
 

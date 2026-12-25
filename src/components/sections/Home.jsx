@@ -1,10 +1,10 @@
 import { RevealOnScroll } from '../RevealOnScroll';
 
 const proofPoints = [
-  { value: '5+', label: 'Years building for the web' },
+  { value: '5.5+', label: 'Years building full-stack systems' },
   { value: '~2 days → 15 min', label: 'Report-prep workflow' },
   { value: '30%', label: 'Faster page loads' },
-  { value: '2,000+', label: 'Records virtualized' },
+  { value: '100+ pages', label: 'Virtualized report workspace' },
 ];
 
 export const Home = () => {
@@ -22,20 +22,20 @@ export const Home = () => {
         <RevealOnScroll className="relative z-10">
           <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-cyan-200/20 bg-cyan-200/[0.06] px-3.5 py-2 text-xs font-medium tracking-wide text-cyan-100">
             <span className="h-2 w-2 rounded-full bg-emerald-300 shadow-[0_0_10px_rgba(110,231,183,0.75)]" />
-            Senior Software Engineer · Frontend-heavy
+            Senior Software Engineer · Full-Stack (React & Python/FastAPI)
           </div>
 
           <p className="mb-4 font-mono text-sm text-slate-500">Hello, I'm</p>
           <h1 className="max-w-3xl text-5xl font-semibold leading-[1.03] tracking-[-0.055em] text-white sm:text-6xl lg:text-7xl">
             Aloknath <span className="text-gradient">Sah.</span>
             <span className="mt-3 block text-3xl font-medium leading-tight tracking-[-0.035em] text-slate-300 sm:text-4xl lg:text-[2.65rem]">
-              I make complex frontend systems feel simple.
+              I lead end-to-end product engineering from UI to APIs.
             </span>
           </h1>
 
           <p className="mt-7 max-w-xl text-base leading-8 text-slate-400 sm:text-lg">
-            I build scalable React and TypeScript experiences, with a focus on frontend architecture,
-            performance, accessibility, and data-intensive products—from AI-powered workflows to interfaces used at scale.
+            I build scalable React, TypeScript, and Python/FastAPI products—owning micro-frontends,
+            async queues, Redis caching, Cosmos DB persistence, and high-throughput document pipelines on Azure.
           </p>
 
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
@@ -64,23 +64,23 @@ export const Home = () => {
                 <span className="h-2.5 w-2.5 rounded-full bg-amber-300/90" />
                 <span className="h-2.5 w-2.5 rounded-full bg-emerald-300/90" />
               </div>
-              <span className="font-mono text-[11px] text-slate-500">engineering-notes.ts</span>
+              <span className="font-mono text-[11px] text-slate-500">system-notes.ts</span>
               <span className="text-xs text-cyan-200">●</span>
             </div>
             <div className="p-5 sm:p-7">
               <div className="mb-5 flex items-center justify-between">
                 <div>
                   <p className="text-xs uppercase tracking-[0.2em] text-slate-500">Core strengths</p>
-                  <h2 className="mt-1 text-lg font-semibold text-white">Build for the real world.</h2>
+                  <h2 className="mt-1 text-lg font-semibold text-white">Own the full product loop.</h2>
                 </div>
-                <span className="rounded-xl border border-cyan-200/20 bg-cyan-200/10 px-3 py-2 font-mono text-xs text-cyan-100">{`{ UI }`}</span>
+                <span className="rounded-xl border border-cyan-200/20 bg-cyan-200/10 px-3 py-2 font-mono text-xs text-cyan-100">{`{ FS }`}</span>
               </div>
 
               <div className="space-y-3">
                 {[
-                  { key: '01', title: 'Architecture & systems', detail: 'Reusable components · Micro frontends', width: 'w-[91%]', color: 'from-cyan-300 to-blue-400' },
-                  { key: '02', title: 'Performance engineering', detail: 'Virtualization · Caching · Rendering', width: 'w-[86%]', color: 'from-blue-400 to-violet-400' },
-                  { key: '03', title: 'Product experience', detail: 'Accessibility · Interaction · Resilience', width: 'w-[94%]', color: 'from-emerald-300 to-cyan-300' },
+                  { key: '01', title: 'Frontend & micro-frontends', detail: 'React · TypeScript · Module Federation · Virtualization', width: 'w-[92%]', color: 'from-cyan-300 to-blue-400' },
+                  { key: '02', title: 'Backend & distributed systems', detail: 'Python · FastAPI · Service Bus · Redis · Cosmos DB', width: 'w-[89%]', color: 'from-blue-400 to-violet-400' },
+                  { key: '03', title: 'Product & AI pipelines', detail: 'Document exports · Caching · Reliability · WCAG AA', width: 'w-[91%]', color: 'from-emerald-300 to-cyan-300' },
                 ].map((item) => (
                   <div key={item.key} className="rounded-xl border border-white/[0.07] bg-white/[0.025] p-4">
                     <div className="flex items-start gap-3">
@@ -111,7 +111,7 @@ export const Home = () => {
               </div>
             </div>
           </div>
-          <p className="relative mt-4 text-center font-mono text-[11px] tracking-wide text-slate-600">Thoughtful UI · Measurable impact · Maintainable systems</p>
+          <p className="relative mt-4 text-center font-mono text-[11px] tracking-wide text-slate-600">Full-stack ownership · Measurable impact · Maintainable systems</p>
         </RevealOnScroll>
       </div>
 

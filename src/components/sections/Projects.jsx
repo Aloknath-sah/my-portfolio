@@ -69,7 +69,7 @@ export const Projects = () => {
               <div className="p-6 sm:p-9 lg:p-11">
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="rounded-full border border-cyan-200/25 bg-cyan-200/10 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.15em] text-cyan-100">01 · Featured project</span>
-                  <span className="rounded-full border border-white/10 px-3 py-1 text-[11px] text-slate-400">Independent build</span>
+                  <span className="rounded-full border border-white/10 px-3 py-1 text-[11px] text-slate-400">Frontend architecture</span>
                 </div>
                 <h3 className="mt-6 text-3xl font-semibold tracking-tight text-white sm:text-4xl">PageForge</h3>
                 <p className="mt-2 text-lg text-cyan-100/80">A visual landing page builder</p>
@@ -84,7 +84,7 @@ export const Projects = () => {
                   </div>
                   <div className="rounded-xl border border-white/[0.08] bg-black/20 p-4">
                     <p className="text-xs font-semibold uppercase tracking-[0.15em] text-slate-500">Engineering focus</p>
-                    <p className="mt-2 text-sm leading-6 text-slate-200">Schema-driven rendering, editor state, history, auth, persistence and versioning.</p>
+                    <p className="mt-2 text-sm leading-6 text-slate-200">Schema-driven rendering, undo/redo editor history, client state normalization, live preview, and component isolation.</p>
                   </div>
                 </div>
 
@@ -129,7 +129,7 @@ export const Projects = () => {
                     </div>
                   </div>
                 </div>
-                <p className="relative mt-4 text-center text-xs text-slate-500">A schema-driven editor experience, built end to end.</p>
+                <p className="relative mt-4 text-center text-xs text-slate-500">A schema-driven frontend editor experience.</p>
               </div>
             </div>
           </article>
